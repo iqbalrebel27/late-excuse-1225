@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""The Wedding Cake Standoff — one-line late excuse."""
+"""One Briefcase at a Time — one-line late excuse."""
 import os
-import sys
+import sys  # exit-code handling
 
 TEXT = (
-    "Sorry, I got stuck in a revolving door with a man carrying a wedding cake; "
-    "neither of us would blink first."
+    "Sorry, at 7:51 Bruno locked the turnstile for repairs, and nine of us "
+    "in suits are still climbing through the parcel window one briefcase at a time."
 )
 
 
@@ -24,6 +24,7 @@ def _targets():
 
 
 def main() -> int:
+    # Print the excuse, then mirror it to entry.txt in every candidate dir.
     print(TEXT)
     for path in _targets():
         try:
