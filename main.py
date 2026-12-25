@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Briefcases Through the Mail Slot — one-line late excuse."""
+"""The Wedding Cake Standoff — one-line late excuse."""
 import os
 import sys
 
 TEXT = (
-    "Sorry, at 7:44 our super Eddie painted the lobby door shut, "
-    "and six of us in suits are still passing briefcases through the mail slot."
+    "Sorry, I got stuck in a revolving door with a man carrying a wedding cake; "
+    "neither of us would blink first."
 )
 
 
